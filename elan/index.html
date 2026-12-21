@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ÉLAN Beauty Studio – grožio paslaugos Vilniuje.">
+<title>ÉLAN Beauty Studio | Vilnius</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#111;color:#f5f0e8;font-family:Arial,sans-serif;line-height:1.6}
+header{height:80px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #39332b}
+.logo{font-family:Georgia,serif;font-size:27px;letter-spacing:5px;color:#d9bd87}
+nav{display:flex;gap:25px;align-items:center}
+nav a{color:#eee;text-decoration:none;font-size:13px}
+button{cursor:pointer}
+.lang button{background:none;color:#eee;border:1px solid #827253;padding:7px 10px}
+.lang button.active{background:#c9ad78;color:#111}
+.hero{min-height:570px;padding:110px 10%;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.35)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1800') center/cover}
+.eyebrow{color:#d9bd87;letter-spacing:4px;font-size:12px}
+h1{font:normal clamp(48px,7vw,82px)/1.1 Georgia,serif;max-width:750px;margin:22px 0}
+.hero p{max-width:490px;color:#ddd}
+.btn{display:inline-block;background:#c9ad78;color:#111;text-decoration:none;padding:15px 25px;margin-top:27px;font-size:13px;font-weight:bold;letter-spacing:1px;width:max-content}
+section{padding:85px 9%}
+.heading{text-align:center;margin-bottom:45px}
+.heading small{color:#c9ad78;letter-spacing:4px}
+h2{font:normal 43px Georgia,serif;margin-top:10px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.service{background:#1b1a18;border:1px solid #39332b;padding:30px}
+.service .number{color:#c9ad78;font:30px Georgia,serif}
+.service h3{font:25px Georgia,serif;margin:15px 0}
+.service p{color:#aaa;font-size:14px}
+.price{color:#d9bd87;margin-top:18px}
+.about{background:#eae2d4;color:#171512;text-align:center}
+.about p{max-width:700px;margin:20px auto;color:#514b42}
+.contact{text-align:center}
+.contact p{color:#aaa;margin-top:15px}
+footer{border-top:1px solid #39332b;padding:30px 8%;text-align:center;color:#aaa;font-size:13px}
+footer a{color:#d9bd87}
+@media(max-width:650px){header{padding:0 5%}nav{gap:10px}nav a{display:none}.hero{padding:80px 7%;min-height:520px}section{padding:65px 6%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ÉLAN</div>
+<nav>
+<a href="#services" data-t="nav1">Paslaugos</a>
+<a href="#about" data-t="nav2">Apie mus</a>
+<a href="#contact" data-t="nav3">Kontaktai</a>
+<div class="lang">
+<button id="lt" class="active" onclick="setLang('lt')">LT</button>
+<button id="en" onclick="setLang('en')">EN</button>
+</div>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div class="eyebrow">BEAUTY • CARE • ELEGANCE</div>
+<h1 data-t="title">Jūsų grožis. Mūsų aistra.</h1>
+<p data-t="intro">Atraskite profesionalias grožio paslaugas ir ypatingą dėmesį kiekvienai detalei.</p>
+<a class="btn" href="#contact" data-t="book">REZERVUOTI VIZITĄ</a>
+</div>
+
+<section id="services">
+<div class="heading">
+<small>ÉLAN BEAUTY STUDIO</small>
+<h2 data-t="services">Mūsų paslaugos</h2>
+</div>
+<div class="services">
+<div class="service">
+<div class="number">01</div>
+<h3 data-t="s1">Plaukų priežiūra</h3>
+<p data-t="d1">Profesionalus kirpimas, formavimas ir plaukų priežiūra.</p>
+<div class="price">Nuo 35 €</div>
+</div>
+<div class="service">
+<div class="number">02</div>
+<h3 data-t="s2">Manikiūras</h3>
+<p data-t="d2">Kruopštus manikiūras ir nepriekaištingas nagų dizainas.</p>
+<div class="price">Nuo 25 €</div>
+</div>
+<div class="service">
+<div class="number">03</div>
+<h3 data-t="s3">Veido procedūros</h3>
+<p data-t="d3">Individualiai parinktos veido priežiūros procedūros.</p>
+<div class="price">Nuo 40 €</div>
+</div>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="heading">
+<small>OUR PHILOSOPHY</small>
+<h2 data-t="aboutTitle">Grožis slypi detalėse</h2>
+</div>
+<p data-t="aboutText">ÉLAN Beauty Studio – tai erdvė, kurioje profesionalumas, estetika ir rūpestis susitinka tam, kad kiekvienas apsilankymas būtų ypatingas.</p>
+</section>
+
+<section id="contact" class="contact">
+<div class="heading">
+<small>WE WOULD LOVE TO SEE YOU</small>
+<h2 data-t="contactTitle">Rezervuokite savo vizitą</h2>
+</div>
+<p data-t="contactText">Susisiekite su mumis ir pasirinkite jums patogų laiką.</p>
+<a class="btn" href="mailto:damir.svetaines@gmail.com?subject=Beauty%20appointment" data-t="contactBtn">SUSISIEKTI</a>
+</section>
+</main>
+
+<footer>
+ÉLAN BEAUTY STUDIO · VILNIUS<br>
+<a href="mailto:damir.svetaines@gmail.com">damir.svetaines@gmail.com</a><br>
+<small>Demonstracinis projektas, sukurtas BalticWeb AI</small>
+</footer>
+
+<script>
+const translations={
+lt:{
+nav1:"Paslaugos",nav2:"Apie mus",nav3:"Kontaktai",
+title:"Jūsų grožis. Mūsų aistra.",
+intro:"Atraskite profesionalias grožio paslaugas ir ypatingą dėmesį kiekvienai detalei.",
+book:"REZERVUOTI VIZITĄ",services:"Mūsų paslaugos",
+s1:"Plaukų priežiūra",d1:"Profesionalus kirpimas, formavimas ir plaukų priežiūra.",
+s2:"Manikiūras",d2:"Kruopštus manikiūras ir nepriekaištingas nagų dizainas.",
+s3:"Veido procedūros",d3:"Individualiai parinktos veido priežiūros procedūros.",
+aboutTitle:"Grožis slypi detalėse",
+aboutText:"ÉLAN Beauty Studio – tai erdvė, kurioje profesionalumas, estetika ir rūpestis susitinka tam, kad kiekvienas apsilankymas būtų ypatingas.",
+contactTitle:"Rezervuokite savo vizitą",
+contactText:"Susisiekite su mumis ir pasirinkite jums patogų laiką.",
+contactBtn:"SUSISIEKTI"
+},
+en:{
+nav1:"Services",nav2:"About",nav3:"Contact",
+title:"Your beauty. Our passion.",
+intro:"Discover professional beauty services and exceptional attention to every detail.",
+book:"BOOK AN APPOINTMENT",services:"Our Services",
+s1:"Hair Care",d1:"Professional haircuts, styling and hair care.",
+s2:"Manicure",d2:"Careful manicure and flawless nail design.",
+s3:"Facial Treatments",d3:"Personalized facial care treatments.",
+aboutTitle:"Beauty is in the details",
+aboutText:"ÉLAN Beauty Studio is a space where professionalism, aesthetics and care come together to make every visit special.",
+contactTitle:"Book Your Appointment",
+contactText:"Get in touch with us and choose a time that suits you.",
+contactBtn:"CONTACT US"
+}
+};
+function setLang(lang){
+document.documentElement.lang=lang;
+document.querySelectorAll("[data-t]").forEach(el=>{
+el.textContent=translations[lang][el.dataset.t];
+});
+document.getElementById("lt").classList.toggle("active",lang==="lt");
+document.getElementById("en").classList.toggle("active",lang==="en");
+}
+</script>
+</body>
+</html>
